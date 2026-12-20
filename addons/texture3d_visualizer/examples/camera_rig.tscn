@@ -15,4 +15,5 @@ camera_distance = 11.021355
 transform = Transform3D(1, 0, 0, 0, 0.9020888, 0.4315505, 0, -0.4315505, 0.9020888, 0, 0, 0)
 
 [node name="Camera3D" type="Camera3D" parent="Arm" unique_id=628604127]
+unique_name_in_owner = true
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 11.021355)
