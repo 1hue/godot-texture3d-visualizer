@@ -224,7 +224,6 @@ text = "Generating Noise..."
 
 [node name="Update" type="Button" parent="Margin" unique_id=650510431 groups=["hideable"]]
 unique_name_in_owner = true
-visible = false
 layout_mode = 1
 anchors_preset = 7
 anchor_left = 0.5

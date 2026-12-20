@@ -29,20 +29,19 @@ func _ready() -> void:
 		icon.height = 16
 		preset_option.add_icon_item(icon, preset.resource_path.get_file().get_basename())
 
-	var preset := presets[preset_option.selected]
-	gradient.offsets = preset.offsets
-	gradient.colors = preset.colors
 
-	load_stops(preset)
+func edit(color_ramp: Gradient) -> void:
+	preview.texture.gradient = color_ramp
+	load_stops(color_ramp)
 
 
-func load_stops(preset: Gradient) -> void:
+func load_stops(source: Gradient) -> void:
 	for row in stops.get_children():
 		stops.remove_child(row)
 		row.queue_free()
 
-	for index in preset.get_point_count():
-		add_stop(preset.get_offset(index), preset.get_color(index))
+	for index in source.get_point_count():
+		add_stop(source.get_offset(index), source.get_color(index))
 
 
 func add_stop(offset: float, color: Color) -> void:
@@ -50,11 +49,11 @@ func add_stop(offset: float, color: Color) -> void:
 
 	var color_button: ColorPickerButton = row.get_node(^"Color")
 	color_button.color = color
-	color_button.color_changed.connect(edit.unbind(1))
+	color_button.color_changed.connect(emit_stops.unbind(1))
 
 	var slider: HSlider = row.get_node(^"Offset")
 	slider.value = offset
-	slider.value_changed.connect(edit.unbind(1))
+	slider.value_changed.connect(emit_stops.unbind(1))
 
 	var remove_button: Button = row.get_node(^"Remove")
 	remove_button.pressed.connect(remove_stop.bind(row))
@@ -69,20 +68,20 @@ func remove_stop(row: Control) -> void:
 
 	stops.remove_child(row)
 	row.queue_free()
-	edit()
+	emit_stops()
 
 
 func _on_preset_item_selected(index: int) -> void:
 	load_stops(presets[index])
-	edit()
+	emit_stops()
 
 
 func _on_add_stop_pressed() -> void:
 	add_stop(0.5, gradient.sample(0.5))
-	edit()
+	emit_stops()
 
 
-func edit() -> void:
+func emit_stops() -> void:
 	var offsets := PackedFloat32Array()
 	var colors := PackedColorArray()
 

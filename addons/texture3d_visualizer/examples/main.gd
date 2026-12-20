@@ -35,6 +35,9 @@ var texture: NoiseTexture3D:
 func _ready() -> void:
 	ui.set_uniforms(get_uniform(&"lod_bias"), get_uniform(&"alpha_thickness"), get_uniform(&"translation"))
 	ui.set_texture_offset(get_uniform(&"offset"))
+	ui.set_auto_update(edit_queue.auto_apply, edit_queue.delay)
+	ui.set_fov(camera_rig.camera.fov)
+	ui.set_wireframe(mesh.material_overlay.get_shader_parameter(&"enabled"))
 
 	apply_preset(ui.selected_preset)
 
@@ -70,7 +73,7 @@ func apply_preset(index: int) -> void:
 
 	var preset: NoiseTexture3D = ResourceLoader.load(PRESETS[index], "", ResourceLoader.CACHE_MODE_IGNORE)
 	preset.changed.connect(ui.set_generating.bind(false))
-	preset.color_ramp = ui.gradient
+	preset.color_ramp = texture.color_ramp.duplicate()
 	material.set_shader_parameter(&"tex", preset)
 	fit_texture_to_mesh()
 	edit_queue.apply()

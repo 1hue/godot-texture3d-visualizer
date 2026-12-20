@@ -22,7 +22,6 @@ layout_mode = 2
 unique_name_in_owner = true
 layout_mode = 2
 accessibility_name = "Auto-update toggle"
-button_pressed = true
 text = "Auto-update"
 
 [node name="Label" type="Label" parent="Update" unique_id=1345340401]
@@ -158,9 +157,9 @@ popup/item_5/text = "ZYX"
 popup/item_5/id = 5
 
 [node name="Wireframe" type="CheckBox" parent="." unique_id=924099817]
+unique_name_in_owner = true
 layout_mode = 2
 accessibility_name = "Wireframe toggle"
-button_pressed = true
 text = "Wireframe"
 
 [node name="Offset" type="VBoxContainer" parent="." unique_id=153757357]

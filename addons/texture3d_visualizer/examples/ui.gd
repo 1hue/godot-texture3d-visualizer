@@ -34,8 +34,6 @@ const PauseIcon: Texture2D = preload("res://addons/texture3d_visualizer/examples
 
 var animating: bool:
 	get: return scene_settings.animating
-var gradient: Gradient:
-	get: return noise_texture_settings.gradient
 var selected_preset: int:
 	get: return preset_group.get_pressed_button().get_index()
 
@@ -69,6 +67,19 @@ func edit(texture: NoiseTexture3D) -> void:
 	noise_texture_settings.edit(texture)
 	noise_settings.edit(texture.noise)
 	set_generating(generating_bar.visible)
+
+
+func set_auto_update(enabled: bool, delay: float) -> void:
+	update_button.visible = not enabled
+	scene_settings.set_auto_update(enabled, delay)
+
+
+func set_fov(fov: float) -> void:
+	scene_settings.set_fov(fov)
+
+
+func set_wireframe(enabled: bool) -> void:
+	scene_settings.set_wireframe(enabled)
 
 
 func set_uniforms(lod_bias: float, alpha_thickness: float, translation: int) -> void:

@@ -12,7 +12,11 @@ signal fov_changed(fov: float)
 signal wireframe_toggled(toggled_on: bool)
 signal msaa_selected(msaa: Viewport.MSAA)
 
+@onready var auto_update: CheckBox = %AutoUpdate
+@onready var debounce_field: NumberField = %DebounceField
 @onready var shape_option: OptionButton = %ShapeOption
+@onready var fov_field: NumberField = %FieldOfViewField
+@onready var wireframe: CheckBox = %Wireframe
 @onready var msaa_option: OptionButton = %MsaaOption
 @onready var lod_bias_field: NumberField = %LodBiasField
 @onready var alpha_thickness_field: NumberField = %AlphaThicknessField
@@ -26,6 +30,19 @@ var animating: bool:
 
 func _ready() -> void:
 	msaa_option.select(ProjectSettings.get_setting("rendering/anti_aliasing/quality/msaa_3d"))
+
+
+func set_auto_update(enabled: bool, delay: float) -> void:
+	auto_update.set_pressed_no_signal(enabled)
+	debounce_field.set_value_no_signal(delay)
+
+
+func set_fov(fov: float) -> void:
+	fov_field.set_value_no_signal(fov)
+
+
+func set_wireframe(enabled: bool) -> void:
+	wireframe.set_pressed_no_signal(enabled)
 
 
 func set_uniforms(lod_bias: float, alpha_thickness: float, translation: int) -> void:
