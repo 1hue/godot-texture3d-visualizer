@@ -25,7 +25,7 @@
 **A:** For global effects like clouds, yes. For limited size objects, Texture3DVisualizer. You get the performance benefits of [GeometryInstance3D](https://docs.godotengine.org/en/stable/classes/class_geometryinstance3d.html) - free frustum culling, visibility range, etc.
 
 **Q:** _Aren't 3D textures like super expensive?_<br>
-**A:** Past a certain resolution, yes. But 256px³ RGBA8 is only 64MB. Rendering it is the cost of sampling at each raymarching step. And steps here are tied to the resolution, up to 1.73x for diagonals inside the cube. Plus however much screen space the texture takes up.
+**A:** Past a certain resolution, yes. But 256px³ RGBA8 is only 64MB. Rendering it is the cost of sampling at each raymarching step. And steps here are tied to the resolution, up to 1.73x for diagonals inside the cube. Times however much screen space the texture takes up.
 
 **Q:** _But for real, what would I use it for?_<br>
 **A:** Some cool compute shaders inspired by real world physics. Subatomic particle visualizations and stuff. A hologram that shows a nebula with enemy blips or a virus spreading. Use [Texture3DRD](https://docs.godotengine.org/en/stable/classes/class_texture3drd.html).
