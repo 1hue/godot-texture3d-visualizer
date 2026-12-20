@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bisax1fxqarej"]
+
+[ext_resource type="Script" uid="uid://bil0241bx44ue" path="res://addons/texture3d_visualizer/examples/help_button.gd" id="1_aqgl5"]
+[ext_resource type="PackedScene" uid="uid://bqielcmlwu2in" path="res://addons/texture3d_visualizer/examples/help_tooltip.tscn" id="2_mrp1c"]
+
+[node name="HelpButton" type="Button" unique_id=1481734574]
+focus_mode = 0
+text = "?"
+flat = true
+script = ExtResource("1_aqgl5")
+tooltip_scene = ExtResource("2_mrp1c")

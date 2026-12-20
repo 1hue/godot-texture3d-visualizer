@@ -1,14 +1,14 @@
 [gd_scene format=3 uid="uid://bf5oxc0n30t8a"]
 
-[ext_resource type="Script" uid="uid://cr3hhwplxc130" path="res://demo/main.gd" id="1_h2yge"]
+[ext_resource type="Script" uid="uid://cr3hhwplxc130" path="res://addons/texture3d_visualizer/examples/main.gd" id="1_h2yge"]
 [ext_resource type="Shader" uid="uid://bh4h4728r6bbu" path="res://addons/texture3d_visualizer/visualizer.gdshader" id="1_ig7tw"]
-[ext_resource type="PackedScene" uid="uid://r1w7t7yvxju7" path="res://demo/camera_rig.tscn" id="2_au1l0"]
+[ext_resource type="PackedScene" uid="uid://r1w7t7yvxju7" path="res://addons/texture3d_visualizer/examples/camera_rig.tscn" id="2_au1l0"]
 [ext_resource type="Material" uid="uid://wdu5t7jxdsp6" path="res://addons/texture3d_visualizer/resources/wireframe_material.tres" id="4_f8mb2"]
 [ext_resource type="NoiseTexture3D" uid="uid://ck8aoq1w5jbm5" path="res://addons/texture3d_visualizer/resources/cellular_noise_3d.tres" id="4_wrxtx"]
 [ext_resource type="BoxMesh" uid="uid://bx0uxo031ovt1" path="res://addons/texture3d_visualizer/resources/box_mesh.tres" id="5_f8mb2"]
 [ext_resource type="Script" uid="uid://brrj5rwdl44ey" path="res://addons/texture3d_visualizer/texture3d_visualizer.gd" id="5_ykfgg"]
-[ext_resource type="Script" uid="uid://or4b1v4or022" path="res://demo/edit_queue.gd" id="9_k2v7q"]
-[ext_resource type="PackedScene" uid="uid://bkpb3sdg2lb86" path="res://demo/ui.tscn" id="9_r3n8w"]
+[ext_resource type="Script" uid="uid://or4b1v4or022" path="res://addons/texture3d_visualizer/examples/edit_queue.gd" id="9_auorh"]
+[ext_resource type="PackedScene" uid="uid://bkpb3sdg2lb86" path="res://addons/texture3d_visualizer/examples/ui.tscn" id="9_wvb37"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_ig7tw"]
 sky_top_color = Color(0.043137256, 0.05882353, 0.07058824, 1)
@@ -54,13 +54,13 @@ mesh = ExtResource("5_f8mb2")
 script = ExtResource("5_ykfgg")
 metadata/_custom_type_script = "uid://brrj5rwdl44ey"
 
-[node name="UI" parent="." unique_id=1813090237 instance=ExtResource("9_r3n8w")]
+[node name="UI" parent="." unique_id=1813090237 instance=ExtResource("9_wvb37")]
 unique_name_in_owner = true
 
 [node name="EditQueue" type="Timer" parent="." unique_id=467082941]
 unique_name_in_owner = true
 one_shot = true
-script = ExtResource("9_k2v7q")
+script = ExtResource("9_auorh")
 metadata/_custom_type_script = "uid://or4b1v4or022"
 
 [connection signal="auto_update_toggled" from="UI" to="EditQueue" method="set_auto_apply"]

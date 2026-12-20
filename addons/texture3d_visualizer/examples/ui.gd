@@ -17,8 +17,8 @@ signal wireframe_toggled(toggled_on: bool)
 signal rotation_paused(paused: bool)
 signal zoom_reset
 
-const PlayIcon: Texture2D = preload("res://demo/icons/play.svg")
-const PauseIcon: Texture2D = preload("res://demo/icons/pause.svg")
+const PlayIcon: Texture2D = preload("res://addons/texture3d_visualizer/examples/icons/play.svg")
+const PauseIcon: Texture2D = preload("res://addons/texture3d_visualizer/examples/icons/pause.svg")
 
 @export var preset_group: ButtonGroup
 
@@ -52,19 +52,28 @@ func _ready() -> void:
 
 
 func _input(event: InputEvent) -> void:
-	var is_submit := event.is_action_pressed(&"ui_text_submit")
+	var key := event as InputEventKey
+	if not key or not key.pressed or key.echo:
+		return
+
+	var is_submit := key.is_action_pressed(&"ui_text_submit")
 	var is_text_focused := get_viewport().gui_get_focus_owner() is LineEdit
-	var is_update := event.is_action_pressed(&"update")
+	var is_update := key.ctrl_pressed and key.physical_keycode == KEY_ENTER
+
 	if is_update or is_submit and is_text_focused:
 		update_requested.emit.call_deferred()
 
 
 func _unhandled_input(event: InputEvent) -> void:
-	if event.is_action_pressed(&"ui_hide"):
-		get_tree().set_group(&"hideable", "visible", not play_pause.visible)
+	var key := event as InputEventKey
+	if not key or not key.pressed or key.echo:
+		return
 
-	if event.is_action_pressed(&"pause"):
-		play_pause.button_pressed = not play_pause.button_pressed
+	match key.physical_keycode:
+		KEY_H:
+			get_tree().set_group(&"hideable", "visible", not play_pause.visible)
+		KEY_R:
+			play_pause.button_pressed = not play_pause.button_pressed
 
 
 func edit(texture: NoiseTexture3D) -> void:

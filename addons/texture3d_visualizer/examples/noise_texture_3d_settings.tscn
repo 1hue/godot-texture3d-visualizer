@@ -1,21 +1,21 @@
 [gd_scene format=3 uid="uid://dniq7dc630eps"]
 
 [ext_resource type="NoiseTexture3D" uid="uid://ck8aoq1w5jbm5" path="res://addons/texture3d_visualizer/resources/cellular_noise_3d.tres" id="4_wrxtx"]
-[ext_resource type="Script" uid="uid://c3lfe6110pgau" path="res://demo/color_ramp_editor.gd" id="6_g8k3w"]
-[ext_resource type="Gradient" uid="uid://excxeju523ty" path="res://demo/resources/gradient_01.tres" id="6_tyykh"]
-[ext_resource type="Gradient" uid="uid://k0mvx6friwnc" path="res://demo/resources/gradient_02.tres" id="7_n5r2x"]
-[ext_resource type="Gradient" uid="uid://b5jekrdsgckjo" path="res://demo/resources/gradient_03.tres" id="8_c9m6t"]
-[ext_resource type="PackedScene" uid="uid://bisax1fxqarej" path="res://demo/help_button.tscn" id="8_guwsh"]
-[ext_resource type="Texture2D" uid="uid://c6ucnwohdh6q0" path="res://demo/icons/warning.svg" id="9_h7zab"]
-[ext_resource type="Gradient" uid="uid://bxksrxu1uc086" path="res://demo/resources/gradient_07.tres" id="9_nqthw"]
-[ext_resource type="Script" uid="uid://pb06boia1pld" path="res://demo/noise_texture_3d_settings.gd" id="9_y2p4h"]
-[ext_resource type="Gradient" uid="uid://hrnbshxgi5is" path="res://demo/resources/gradient_04.tres" id="10_xymjr"]
-[ext_resource type="Gradient" uid="uid://b2a0kgbyvyqyh" path="res://demo/resources/gradient_05.tres" id="11_3x0y3"]
-[ext_resource type="PackedScene" uid="uid://dkqusdato3i4n" path="res://demo/property_row.tscn" id="11_lnpp2"]
-[ext_resource type="Gradient" uid="uid://cl0fthxhk2cyq" path="res://demo/resources/gradient_06.tres" id="12_jylf6"]
+[ext_resource type="Script" uid="uid://c3lfe6110pgau" path="res://addons/texture3d_visualizer/examples/color_ramp_editor.gd" id="6_dgim6"]
+[ext_resource type="Gradient" uid="uid://excxeju523ty" path="res://addons/texture3d_visualizer/examples/resources/gradient_01.tres" id="6_tyykh"]
+[ext_resource type="Gradient" uid="uid://k0mvx6friwnc" path="res://addons/texture3d_visualizer/examples/resources/gradient_02.tres" id="7_45l00"]
+[ext_resource type="PackedScene" uid="uid://bisax1fxqarej" path="res://addons/texture3d_visualizer/examples/help_button.tscn" id="8_guwsh"]
+[ext_resource type="Gradient" uid="uid://b5jekrdsgckjo" path="res://addons/texture3d_visualizer/examples/resources/gradient_03.tres" id="8_musqw"]
+[ext_resource type="Script" uid="uid://pb06boia1pld" path="res://addons/texture3d_visualizer/examples/noise_texture_3d_settings.gd" id="9_dqcbb"]
+[ext_resource type="Texture2D" uid="uid://c6ucnwohdh6q0" path="res://addons/texture3d_visualizer/examples/icons/warning.svg" id="9_fyciq"]
+[ext_resource type="Gradient" uid="uid://bxksrxu1uc086" path="res://addons/texture3d_visualizer/examples/resources/gradient_07.tres" id="9_nqthw"]
+[ext_resource type="Gradient" uid="uid://hrnbshxgi5is" path="res://addons/texture3d_visualizer/examples/resources/gradient_04.tres" id="10_xymjr"]
+[ext_resource type="Gradient" uid="uid://b2a0kgbyvyqyh" path="res://addons/texture3d_visualizer/examples/resources/gradient_05.tres" id="11_3x0y3"]
+[ext_resource type="PackedScene" uid="uid://dkqusdato3i4n" path="res://addons/texture3d_visualizer/examples/property_row.tscn" id="11_lnpp2"]
+[ext_resource type="Gradient" uid="uid://cl0fthxhk2cyq" path="res://addons/texture3d_visualizer/examples/resources/gradient_06.tres" id="12_jylf6"]
 
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_u3f8q"]
-gradient = ExtResource("7_n5r2x")
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_ntrap"]
+gradient = ExtResource("7_45l00")
 height = 16
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_skenp"]
@@ -30,20 +30,20 @@ corner_radius_top_right = 3
 corner_radius_bottom_right = 3
 corner_radius_bottom_left = 3
 
-[sub_resource type="Gradient" id="Gradient_m8j2v"]
+[sub_resource type="Gradient" id="Gradient_xh5xl"]
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_krg87"]
-gradient = SubResource("Gradient_m8j2v")
+gradient = SubResource("Gradient_xh5xl")
 
 [node name="NoiseTexture3DSettings" type="VBoxContainer" unique_id=1491964695]
 theme_override_constants/separation = 16
-script = ExtResource("9_y2p4h")
+script = ExtResource("9_dqcbb")
 
 [node name="ColorRamp" type="VBoxContainer" parent="." unique_id=994020170]
 unique_name_in_owner = true
 layout_mode = 2
-script = ExtResource("6_g8k3w")
-presets = Array[Gradient]([ExtResource("6_tyykh"), ExtResource("7_n5r2x"), ExtResource("8_c9m6t"), ExtResource("10_xymjr"), ExtResource("11_3x0y3"), ExtResource("12_jylf6"), ExtResource("9_nqthw")])
+script = ExtResource("6_dgim6")
+presets = Array[Gradient]([ExtResource("6_tyykh"), ExtResource("7_45l00"), ExtResource("8_musqw"), ExtResource("10_xymjr"), ExtResource("11_3x0y3"), ExtResource("12_jylf6"), ExtResource("9_nqthw")])
 
 [node name="Label" type="Label" parent="ColorRamp" unique_id=93417895]
 layout_mode = 2
@@ -57,7 +57,7 @@ icon_alignment = 2
 selected = 0
 item_count = 1
 popup/item_0/text = "gradient_02"
-popup/item_0/icon = SubResource("GradientTexture2D_u3f8q")
+popup/item_0/icon = SubResource("GradientTexture2D_ntrap")
 popup/item_0/id = 0
 
 [node name="PreviewRow" type="HBoxContainer" parent="ColorRamp" unique_id=1281771142]
@@ -109,7 +109,7 @@ RGBA8 is 4 bytes per texel:
 accessibility_name = "Resolution warning"
 button_mask = 0
 text = ""
-icon = ExtResource("9_h7zab")
+icon = ExtResource("9_fyciq")
 
 [node name="ResolutionOption" type="OptionButton" parent="Resolution" unique_id=281380450]
 unique_name_in_owner = true
