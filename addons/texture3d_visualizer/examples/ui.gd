@@ -15,7 +15,6 @@ signal uniform_changed(uniform: StringName, value: Variant)
 signal fov_changed(fov: float)
 signal wireframe_toggled(toggled_on: bool)
 signal rotation_paused(paused: bool)
-signal zoom_reset
 
 const PlayIcon: Texture2D = preload("res://addons/texture3d_visualizer/examples/icons/play.svg")
 const PauseIcon: Texture2D = preload("res://addons/texture3d_visualizer/examples/icons/pause.svg")
@@ -125,7 +124,3 @@ func _on_auto_update_toggled(toggled_on: bool) -> void:
 func _on_play_pause_toggled(toggled_on: bool) -> void:
 	play_pause.icon = PlayIcon if toggled_on else PauseIcon
 	rotation_paused.emit(toggled_on)
-
-
-func _on_reset_pressed() -> void:
-	zoom_reset.emit()

@@ -42,10 +42,6 @@ func _process(delta: float) -> void:
 	camera.position = camera_offset * zoom
 
 
-func reset_zoom() -> void:
-	target_zoom = 1.0
-
-
 func _unhandled_input(event: InputEvent) -> void:
 	var button := event as InputEventMouseButton
 	var motion := event as InputEventMouseMotion
