@@ -153,8 +153,6 @@ Tested with:
 - Compatibility/WebGL mode
 - Godot v4.8
 
-The wireframe works in Mobile/Forward+ only.
-
 <br />
 
 ## Screenshots

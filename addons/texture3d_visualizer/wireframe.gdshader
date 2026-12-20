@@ -13,9 +13,6 @@ void vertex() {
 }
 
 void fragment() {
-	#if CURRENT_RENDERER == RENDERER_COMPATIBILITY
-	discard;
-	#else
 	if (!enabled) {
 		ALPHA = 0.0;
 		discard;
@@ -23,5 +20,4 @@ void fragment() {
 		ALBEDO = COLOR.rgb;
 		ALPHA = COLOR.a;
 	}
-	#endif
 }

@@ -18,6 +18,10 @@ boot_splash/stretch_mode=0
 boot_splash/image="uid://b0jo1asl1odds"
 config/icon="uid://cmwxjrremqiav"
 
+[autoload]
+
+CompatibilityWireframe="*res://addons/texture3d_visualizer/examples/compatibility_wireframe.gd"
+
 [display]
 
 window/quality/screen_space_aa=2
