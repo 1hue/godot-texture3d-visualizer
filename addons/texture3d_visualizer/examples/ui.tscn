@@ -19,6 +19,32 @@ allow_folding_all = true
 resource_local_to_scene = false
 allow_folding_all = true
 
+[sub_resource type="InputEventKey" id="InputEventKey_2nfjv"]
+device = -1
+keycode = 80
+unicode = 112
+
+[sub_resource type="InputEventKey" id="InputEventKey_wtm6e"]
+device = -1
+keycode = 82
+unicode = 114
+
+[sub_resource type="InputEventKey" id="InputEventKey_syrgl"]
+device = -1
+keycode = 32
+unicode = 32
+
+[sub_resource type="Shortcut" id="Shortcut_3bulw"]
+events = [SubResource("InputEventKey_2nfjv"), SubResource("InputEventKey_wtm6e"), SubResource("InputEventKey_syrgl")]
+
+[sub_resource type="InputEventKey" id="InputEventKey_0gbiy"]
+device = -1
+keycode = 72
+unicode = 104
+
+[sub_resource type="Shortcut" id="Shortcut_2nfjv"]
+events = [SubResource("InputEventKey_0gbiy")]
+
 [node name="UI" type="CanvasLayer" unique_id=342122505]
 script = ExtResource("1_4bsgp")
 preset_group = SubResource("ButtonGroup_ih04w")
@@ -238,16 +264,18 @@ tooltip_text = "Play/pause rotation"
 focus_mode = 0
 accessibility_name = "Play/pause rotation"
 toggle_mode = true
+shortcut = SubResource("Shortcut_3bulw")
 icon = ExtResource("2_p8c81")
 
 [node name="Help" parent="Margin/BottomRight" unique_id=1482890875 instance=ExtResource("4_aggng")]
 layout_mode = 2
 tooltip_text = "[ul]Drag: orbit
 Mouse wheel: zoom
-R: toggle rotation
+P: toggle rotation
 H: toggle UI
 Ctrl+Enter: manual update[/ul]"
 accessibility_name = "Controls help"
+shortcut = SubResource("Shortcut_2nfjv")
 
 [connection signal="pressed" from="Margin/TopLeft/NoisePresets/Button0" to="." method="_on_preset_pressed" binds= [0]]
 [connection signal="pressed" from="Margin/TopLeft/NoisePresets/Button1" to="." method="_on_preset_pressed" binds= [1]]
@@ -255,3 +283,4 @@ accessibility_name = "Controls help"
 [connection signal="auto_update_toggled" from="Margin/TopRight/Scene/Scroll/MarginContainer/SceneSettings" to="." method="_on_auto_update_toggled"]
 [connection signal="pressed" from="Margin/Update" to="." method="_on_update_pressed"]
 [connection signal="toggled" from="Margin/BottomRight/PlayPause" to="." method="_on_play_pause_toggled"]
+[connection signal="pressed" from="Margin/BottomRight/Help" to="." method="_on_help_pressed"]

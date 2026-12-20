@@ -63,18 +63,6 @@ func _input(event: InputEvent) -> void:
 		update_requested.emit.call_deferred()
 
 
-func _unhandled_input(event: InputEvent) -> void:
-	var key := event as InputEventKey
-	if not key or not key.pressed or key.echo:
-		return
-
-	match key.physical_keycode:
-		KEY_H:
-			get_tree().set_group(&"hideable", "visible", not play_pause.visible)
-		KEY_R:
-			play_pause.button_pressed = not play_pause.button_pressed
-
-
 func edit(texture: NoiseTexture3D) -> void:
 	noise_texture_settings.edit(texture)
 	noise_settings.edit(texture.noise)
@@ -124,3 +112,7 @@ func _on_auto_update_toggled(toggled_on: bool) -> void:
 func _on_play_pause_toggled(toggled_on: bool) -> void:
 	play_pause.icon = PlayIcon if toggled_on else PauseIcon
 	rotation_paused.emit(toggled_on)
+
+
+func _on_help_pressed() -> void:
+	get_tree().set_group(&"hideable", "visible", not play_pause.visible)
