@@ -113,7 +113,7 @@ func set_wireframe(enabled: bool) -> void:
 
 
 func set_rotation_paused(paused: bool) -> void:
-	camera_rig.is_paused = paused
+	camera_rig.auto_rotate = not paused
 
 
 func _on_edit_queue_applied(changed: bool) -> void:
