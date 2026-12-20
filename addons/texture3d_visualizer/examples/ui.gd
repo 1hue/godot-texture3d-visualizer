@@ -15,6 +15,7 @@ signal uniform_changed(uniform: StringName, value: Variant)
 signal fov_changed(fov: float)
 signal wireframe_toggled(toggled_on: bool)
 signal rotation_paused(paused: bool)
+signal msaa_selected(msaa: Viewport.MSAA)
 
 const PlayIcon: Texture2D = preload("res://addons/texture3d_visualizer/examples/icons/play.svg")
 const PauseIcon: Texture2D = preload("res://addons/texture3d_visualizer/examples/icons/pause.svg")
@@ -48,6 +49,7 @@ func _ready() -> void:
 	scene_settings.uniform_changed.connect(uniform_changed.emit)
 	scene_settings.fov_changed.connect(fov_changed.emit)
 	scene_settings.wireframe_toggled.connect(wireframe_toggled.emit)
+	scene_settings.msaa_selected.connect(msaa_selected.emit)
 
 
 func _input(event: InputEvent) -> void:

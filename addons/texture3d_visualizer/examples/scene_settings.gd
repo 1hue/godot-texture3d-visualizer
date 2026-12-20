@@ -10,8 +10,10 @@ signal shape_selected(index: int)
 signal uniform_changed(uniform: StringName, value: Variant)
 signal fov_changed(fov: float)
 signal wireframe_toggled(toggled_on: bool)
+signal msaa_selected(msaa: Viewport.MSAA)
 
 @onready var shape_option: OptionButton = %ShapeOption
+@onready var msaa_option: OptionButton = %MsaaOption
 @onready var lod_bias_field: NumberField = %LodBiasField
 @onready var alpha_thickness_field: NumberField = %AlphaThicknessField
 @onready var axis_order_option: OptionButton = %AxisOrderOption
@@ -20,6 +22,10 @@ signal wireframe_toggled(toggled_on: bool)
 
 var animating: bool:
 	get: return animate.button_pressed
+
+
+func _ready() -> void:
+	msaa_option.select(ProjectSettings.get_setting("rendering/anti_aliasing/quality/msaa_3d"))
 
 
 func set_uniforms(lod_bias: float, alpha_thickness: float, translation: int) -> void:
@@ -60,6 +66,10 @@ func _on_alpha_thickness_value_changed(value: float) -> void:
 
 func _on_field_of_view_value_changed(value: float) -> void:
 	fov_changed.emit(value)
+
+
+func _on_msaa_item_selected(index: int) -> void:
+	msaa_selected.emit(index as Viewport.MSAA)
 
 
 func _on_axis_order_item_selected(index: int) -> void:

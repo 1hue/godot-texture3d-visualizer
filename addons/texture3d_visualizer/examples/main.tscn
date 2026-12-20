@@ -66,6 +66,8 @@ metadata/_custom_type_script = "uid://or4b1v4or022"
 [connection signal="auto_update_toggled" from="UI" to="EditQueue" method="set_auto_apply"]
 [connection signal="debounce_changed" from="UI" to="EditQueue" method="set_delay"]
 [connection signal="edited" from="UI" to="EditQueue" method="queue"]
+[connection signal="fov_changed" from="UI" to="." method="set_fov"]
+[connection signal="msaa_selected" from="UI" to="." method="set_msaa"]
 [connection signal="preset_selected" from="UI" to="." method="apply_preset"]
 [connection signal="resolution_selected" from="UI" to="." method="set_resolution"]
 [connection signal="rotation_paused" from="UI" to="." method="set_rotation_paused"]

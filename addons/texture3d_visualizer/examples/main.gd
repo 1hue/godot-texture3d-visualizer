@@ -112,6 +112,14 @@ func set_wireframe(enabled: bool) -> void:
 	mesh.material_overlay.set_shader_parameter(&"enabled", enabled)
 
 
+func set_fov(fov: float) -> void:
+	camera_rig.camera.fov = fov
+
+
+func set_msaa(msaa: Viewport.MSAA) -> void:
+	get_viewport().msaa_3d = msaa
+
+
 func set_rotation_paused(paused: bool) -> void:
 	camera_rig.auto_rotate = not paused
 
