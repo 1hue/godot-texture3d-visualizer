@@ -1,6 +1,7 @@
 .godot/
 /android/
-/dist
+/dist/*
+!/dist/.gdignore
 *~
 *.tmp
 .directory
