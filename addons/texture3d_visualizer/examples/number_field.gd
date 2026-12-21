@@ -2,7 +2,6 @@
 # SPDX-License-Identifier: MIT
 
 @tool
-class_name NumberField
 extends Range
 
 @export var label: String:

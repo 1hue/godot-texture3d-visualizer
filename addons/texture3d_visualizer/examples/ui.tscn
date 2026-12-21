@@ -161,7 +161,7 @@ grow_vertical = 2
 size_flags_horizontal = 8
 mouse_filter = 2
 
-[node name="FpsCounter" type="Label" parent="Margin/TopRight" unique_id=1843530581]
+[node name="FPSCounter" type="Label" parent="Margin/TopRight" unique_id=1843530581]
 unique_name_in_owner = true
 layout_mode = 2
 text = "0 FPS

@@ -1,10 +1,11 @@
 # SPDX-FileCopyrightText: 2026 1hue
 # SPDX-License-Identifier: MIT
 
-class_name SettingsPanel
 extends VBoxContainer
 
 signal edited(resource: Resource, property: String, value: Variant, extra_delay: float)
+
+const PropertyRow = preload("res://addons/texture3d_visualizer/examples/property_row.gd")
 
 
 func edit(resource: Resource) -> void:

@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cr3hhwplxc130" path="res://addons/texture3d_visualizer/examples/main.gd" id="1_h2yge"]
 [ext_resource type="Shader" uid="uid://bh4h4728r6bbu" path="res://addons/texture3d_visualizer/visualizer.gdshader" id="1_ig7tw"]
-[ext_resource type="PackedScene" uid="uid://r1w7t7yvxju7" path="res://addons/texture3d_visualizer/examples/camera_rig.tscn" id="2_au1l0"]
+[ext_resource type="PackedScene" uid="uid://b4x0yv3o4ojw7" path="res://addons/texture3d_visualizer/examples/camera_rig.tscn" id="2_au1l0"]
 [ext_resource type="Material" uid="uid://wdu5t7jxdsp6" path="res://addons/texture3d_visualizer/resources/wireframe_material.tres" id="4_f8mb2"]
 [ext_resource type="NoiseTexture3D" uid="uid://ck8aoq1w5jbm5" path="res://addons/texture3d_visualizer/resources/cellular_noise_3d.tres" id="4_wrxtx"]
 [ext_resource type="BoxMesh" uid="uid://bx0uxo031ovt1" path="res://addons/texture3d_visualizer/resources/box_mesh.tres" id="5_f8mb2"]

@@ -1,10 +1,11 @@
 # SPDX-FileCopyrightText: 2026 1hue
 # SPDX-License-Identifier: MIT
 
-class_name NoiseTexture3DSettings
-extends SettingsPanel
+extends "res://addons/texture3d_visualizer/examples/settings_panel.gd"
 
 signal resolution_selected(width: int)
+
+const ColorRampEditor = preload("res://addons/texture3d_visualizer/examples/color_ramp_editor.gd")
 
 @onready var resolution_option: OptionButton = %ResolutionOption
 @onready var color_ramp: ColorRampEditor = %ColorRamp

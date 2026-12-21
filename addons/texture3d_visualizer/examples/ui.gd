@@ -1,7 +1,6 @@
 # SPDX-FileCopyrightText: 2026 1hue
 # SPDX-License-Identifier: MIT
 
-class_name UI
 extends CanvasLayer
 
 signal preset_selected(index: int)
@@ -19,6 +18,10 @@ signal msaa_selected(msaa: Viewport.MSAA)
 
 const PlayIcon: Texture2D = preload("res://addons/texture3d_visualizer/examples/icons/play.svg")
 const PauseIcon: Texture2D = preload("res://addons/texture3d_visualizer/examples/icons/pause.svg")
+const NoiseTexture3DSettings = preload("res://addons/texture3d_visualizer/examples/noise_texture_3d_settings.gd")
+const SettingsPanel = preload("res://addons/texture3d_visualizer/examples/settings_panel.gd")
+const SceneSettings = preload("res://addons/texture3d_visualizer/examples/scene_settings.gd")
+const FPSCounter = preload("res://addons/texture3d_visualizer/examples/fps_counter.gd")
 
 @export var preset_group: ButtonGroup
 
@@ -26,7 +29,7 @@ const PauseIcon: Texture2D = preload("res://addons/texture3d_visualizer/examples
 @onready var noise_texture_settings: NoiseTexture3DSettings = %NoiseTexture3DSettings
 @onready var noise_settings: SettingsPanel = %FastNoiseLiteSettings
 @onready var scene_settings: SceneSettings = %SceneSettings
-@onready var fps_counter: FpsCounter = %FpsCounter
+@onready var fps_counter: FPSCounter = %FPSCounter
 @onready var generating_bar: ProgressBar = %Generating
 @onready var update_button: Button = %Update
 @onready var play_pause: Button = %PlayPause

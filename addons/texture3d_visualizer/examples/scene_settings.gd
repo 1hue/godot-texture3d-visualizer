@@ -1,7 +1,6 @@
 # SPDX-FileCopyrightText: 2026 1hue
 # SPDX-License-Identifier: MIT
 
-class_name SceneSettings
 extends VBoxContainer
 
 signal auto_update_toggled(toggled_on: bool)
@@ -11,6 +10,8 @@ signal uniform_changed(uniform: StringName, value: Variant)
 signal fov_changed(fov: float)
 signal wireframe_toggled(toggled_on: bool)
 signal msaa_selected(msaa: Viewport.MSAA)
+
+const NumberField = preload("res://addons/texture3d_visualizer/examples/number_field.gd")
 
 @onready var auto_update: CheckBox = %AutoUpdate
 @onready var debounce_field: NumberField = %DebounceField

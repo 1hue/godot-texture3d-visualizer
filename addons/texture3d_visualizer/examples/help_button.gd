@@ -1,7 +1,6 @@
 # SPDX-FileCopyrightText: 2026 1hue
 # SPDX-License-Identifier: MIT
 
-class_name HelpButton
 extends Button
 
 @export var tooltip_scene: PackedScene

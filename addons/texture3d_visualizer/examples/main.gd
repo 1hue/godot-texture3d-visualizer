@@ -3,6 +3,10 @@
 
 extends Node3D
 
+const CameraRig = preload("res://addons/texture3d_visualizer/examples/camera_rig.gd")
+const EditQueue = preload("res://addons/texture3d_visualizer/examples/edit_queue.gd")
+const UI = preload("res://addons/texture3d_visualizer/examples/ui.gd")
+
 const PRESETS: Array[String] = [
 	"res://addons/texture3d_visualizer/resources/perlin_noise_3d.tres",
 	"res://addons/texture3d_visualizer/resources/simplex_noise_3d.tres",

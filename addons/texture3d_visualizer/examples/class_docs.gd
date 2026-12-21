@@ -2,7 +2,6 @@
 # SPDX-License-Identifier: MIT
 
 @tool
-class_name ClassDocs
 ## Parse engine class reference XMLs in [code]res://addons/texture3d_visualizer/examples/docs[/code]
 
 const DOCS_PATH := "res://addons/texture3d_visualizer/examples/docs/%s.xml"
