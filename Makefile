@@ -1,9 +1,10 @@
+ADDON = texture3d_visualizer
 ANNOTATE = xargs -r reuse annotate --copyright=1hue --license=MIT --template=compact --copyright-prefix=spdx-symbol
 SHADERS = '*.gdshader' '*.gdshaderinc' '*.glsl' '*.glsl.inc'
 REPO := $(basename $(notdir $(shell git remote get-url origin)))
 BRANCH := $(shell git branch --show-current)
-PLUGIN_CFG = addons/texture3d_visualizer/plugin.cfg
-VERSION := $(shell sed -n 's/^version="\(.*\)"/\1/p' $(PLUGIN_CFG))
+PLUGIN_CFG = addons/$(ADDON)/plugin.cfg
+VERSION := $(patsubst v%,%,$(shell git describe --tags --abbrev=0))
 
 .PHONY: copyright zip zip-release bump
 
