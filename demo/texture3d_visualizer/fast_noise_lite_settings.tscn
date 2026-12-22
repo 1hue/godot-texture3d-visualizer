@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://gl6ksilnsb4c"]
 
-[ext_resource type="Script" uid="uid://b7cqme8vid2ul" path="res://addons/texture3d_visualizer/examples/settings_panel.gd" id="2_wo64s"]
-[ext_resource type="PackedScene" uid="uid://dkqusdato3i4n" path="res://addons/texture3d_visualizer/examples/property_row.tscn" id="11_l6fyw"]
+[ext_resource type="Script" uid="uid://b7cqme8vid2ul" path="res://demo/texture3d_visualizer/settings_panel.gd" id="2_wo64s"]
+[ext_resource type="PackedScene" uid="uid://dkqusdato3i4n" path="res://demo/texture3d_visualizer/property_row.tscn" id="11_l6fyw"]
 
 [sub_resource type="FastNoiseLite" id="FastNoiseLite_nr33a"]
 

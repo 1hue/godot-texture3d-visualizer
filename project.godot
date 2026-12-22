@@ -20,7 +20,7 @@ config/icon="uid://cmwxjrremqiav"
 
 [autoload]
 
-CompatibilityWireframe="*res://addons/texture3d_visualizer/examples/compatibility_wireframe.gd"
+CompatibilityWireframe="*res://demo/texture3d_visualizer/compatibility_wireframe.gd"
 
 [display]
 

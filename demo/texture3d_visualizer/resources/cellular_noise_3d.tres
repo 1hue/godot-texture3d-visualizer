@@ -1,6 +1,6 @@
 [gd_resource type="NoiseTexture3D" format=3 uid="uid://ck8aoq1w5jbm5"]
 
-[ext_resource type="Gradient" uid="uid://excxeju523ty" path="res://addons/texture3d_visualizer/examples/resources/gradient_01.tres" id="1_men6v"]
+[ext_resource type="Gradient" uid="uid://excxeju523ty" path="res://demo/texture3d_visualizer/resources/gradient_01.tres" id="1_men6v"]
 
 [sub_resource type="FastNoiseLite" id="FastNoiseLite_0xm2m"]
 noise_type = 2

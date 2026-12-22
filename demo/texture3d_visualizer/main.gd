@@ -3,14 +3,14 @@
 
 extends Node3D
 
-const CameraRig = preload("res://addons/texture3d_visualizer/examples/camera_rig.gd")
-const EditQueue = preload("res://addons/texture3d_visualizer/examples/edit_queue.gd")
-const UI = preload("res://addons/texture3d_visualizer/examples/ui.gd")
+const CameraRig = preload("res://demo/texture3d_visualizer/camera_rig.gd")
+const EditQueue = preload("res://demo/texture3d_visualizer/edit_queue.gd")
+const UI = preload("res://demo/texture3d_visualizer/ui.gd")
 
 const PRESETS: Array[String] = [
-	"res://addons/texture3d_visualizer/resources/perlin_noise_3d.tres",
-	"res://addons/texture3d_visualizer/resources/simplex_noise_3d.tres",
-	"res://addons/texture3d_visualizer/resources/cellular_noise_3d.tres",
+	"res://demo/texture3d_visualizer/resources/perlin_noise_3d.tres",
+	"res://demo/texture3d_visualizer/resources/simplex_noise_3d.tres",
+	"res://demo/texture3d_visualizer/resources/cellular_noise_3d.tres",
 ]
 
 const DRIFT_SPEED := 0.1

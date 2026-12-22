@@ -6,9 +6,9 @@ extends VBoxContainer
 
 signal edited(resource: Resource, property: String, value: Variant)
 
-const ClassDocs = preload("res://addons/texture3d_visualizer/examples/class_docs.gd")
-const HelpButton = preload("res://addons/texture3d_visualizer/examples/help_button.gd")
-const NumberField = preload("res://addons/texture3d_visualizer/examples/number_field.gd")
+const ClassDocs = preload("res://demo/texture3d_visualizer/class_docs.gd")
+const HelpButton = preload("res://demo/texture3d_visualizer/help_button.gd")
+const NumberField = preload("res://demo/texture3d_visualizer/number_field.gd")
 
 @export var resource: Resource:
 	set(value):

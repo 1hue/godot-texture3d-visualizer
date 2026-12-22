@@ -20,5 +20,5 @@ jobs:
           TAG: ${{ github.event.release.tag_name }}
         run: |
           zip_name="$REPO_NAME-v${TAG#v}-store.zip"
-          git archive --format=zip -o "$zip_name" HEAD -- addons
+          git archive --format=zip -o "$zip_name" HEAD -- addons demo
           gh release upload "$TAG" "$zip_name"

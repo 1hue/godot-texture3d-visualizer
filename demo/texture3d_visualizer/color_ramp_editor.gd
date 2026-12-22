@@ -5,7 +5,7 @@ extends VBoxContainer
 
 signal edited(resource: Resource, property: String, value: Variant)
 
-const StopRow: PackedScene = preload("res://addons/texture3d_visualizer/examples/stop_row.tscn")
+const StopRow: PackedScene = preload("res://demo/texture3d_visualizer/stop_row.tscn")
 
 @export var presets: Array[Gradient]
 

@@ -5,7 +5,7 @@ extends VBoxContainer
 
 signal edited(resource: Resource, property: String, value: Variant, extra_delay: float)
 
-const PropertyRow = preload("res://addons/texture3d_visualizer/examples/property_row.gd")
+const PropertyRow = preload("res://demo/texture3d_visualizer/property_row.gd")
 
 
 func edit(resource: Resource) -> void:

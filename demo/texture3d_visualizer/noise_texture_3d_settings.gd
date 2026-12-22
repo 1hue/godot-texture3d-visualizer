@@ -1,11 +1,11 @@
 # SPDX-FileCopyrightText: 2026 1hue
 # SPDX-License-Identifier: MIT
 
-extends "res://addons/texture3d_visualizer/examples/settings_panel.gd"
+extends "res://demo/texture3d_visualizer/settings_panel.gd"
 
 signal resolution_selected(width: int)
 
-const ColorRampEditor = preload("res://addons/texture3d_visualizer/examples/color_ramp_editor.gd")
+const ColorRampEditor = preload("res://demo/texture3d_visualizer/color_ramp_editor.gd")
 
 @onready var resolution_option: OptionButton = %ResolutionOption
 @onready var color_ramp: ColorRampEditor = %ColorRamp

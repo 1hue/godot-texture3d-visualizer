@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://lcjm4bxd7h7m"]
 
-[ext_resource type="Script" uid="uid://cc1pmjtfvkujs" path="res://addons/texture3d_visualizer/examples/number_field.gd" id="1_4jhpq"]
+[ext_resource type="Script" uid="uid://cc1pmjtfvkujs" path="res://demo/texture3d_visualizer/number_field.gd" id="1_4jhpq"]
 
 [node name="NumberField" type="Range" unique_id=738630946]
 unique_name_in_owner = false

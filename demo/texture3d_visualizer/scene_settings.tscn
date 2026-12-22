@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://f48td12e7gj6"]
 
-[ext_resource type="PackedScene" uid="uid://lcjm4bxd7h7m" path="res://addons/texture3d_visualizer/examples/number_field.tscn" id="1_xnrhx"]
-[ext_resource type="Script" uid="uid://r4jbm2xmlwm1" path="res://addons/texture3d_visualizer/examples/scene_settings.gd" id="2_vc8sn"]
+[ext_resource type="PackedScene" uid="uid://lcjm4bxd7h7m" path="res://demo/texture3d_visualizer/number_field.tscn" id="1_xnrhx"]
+[ext_resource type="Script" uid="uid://r4jbm2xmlwm1" path="res://demo/texture3d_visualizer/scene_settings.gd" id="2_vc8sn"]
 
 [node name="SceneSettings" type="VBoxContainer" unique_id=1267661425]
 theme_override_constants/separation = 16

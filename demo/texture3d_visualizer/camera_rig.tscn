@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b4x0yv3o4ojw7"]
 
-[ext_resource type="Script" uid="uid://desvyjo6ktybc" path="res://addons/texture3d_visualizer/examples/camera_rig.gd" id="1_oud5t"]
+[ext_resource type="Script" uid="uid://desvyjo6ktybc" path="res://demo/texture3d_visualizer/camera_rig.gd" id="1_oud5t"]
 
 [node name="CameraRig" type="Node3D" unique_id=574430712]
 transform = Transform3D(-0.28523794, 0, -0.9583838, 0, 1, 0, 0.9583838, 0, -0.28523794, 0, 0, 0)

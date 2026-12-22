@@ -11,7 +11,7 @@ signal fov_changed(fov: float)
 signal wireframe_toggled(toggled_on: bool)
 signal msaa_selected(msaa: Viewport.MSAA)
 
-const NumberField = preload("res://addons/texture3d_visualizer/examples/number_field.gd")
+const NumberField = preload("res://demo/texture3d_visualizer/number_field.gd")
 
 @onready var auto_update: CheckBox = %AutoUpdate
 @onready var debounce_field: NumberField = %DebounceField

@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://dkqusdato3i4n"]
 
-[ext_resource type="Script" uid="uid://ci4x4qt8j5vh6" path="res://addons/texture3d_visualizer/examples/property_row.gd" id="1_7pm8f"]
-[ext_resource type="PackedScene" uid="uid://bisax1fxqarej" path="res://addons/texture3d_visualizer/examples/help_button.tscn" id="2_t06td"]
-[ext_resource type="PackedScene" uid="uid://lcjm4bxd7h7m" path="res://addons/texture3d_visualizer/examples/number_field.tscn" id="3_hkv65"]
+[ext_resource type="Script" uid="uid://ci4x4qt8j5vh6" path="res://demo/texture3d_visualizer/property_row.gd" id="1_7pm8f"]
+[ext_resource type="PackedScene" uid="uid://bisax1fxqarej" path="res://demo/texture3d_visualizer/help_button.tscn" id="2_t06td"]
+[ext_resource type="PackedScene" uid="uid://lcjm4bxd7h7m" path="res://demo/texture3d_visualizer/number_field.tscn" id="3_hkv65"]
 
 [node name="PropertyRow" type="VBoxContainer" unique_id=1339913196]
 script = ExtResource("1_7pm8f")

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://uqhntds256kw"]
 
-[ext_resource type="Script" uid="uid://3urq3ryrbv7n" path="res://addons/texture3d_visualizer/examples/foldable_panel.gd" id="1_0i8io"]
-[ext_resource type="StyleBox" uid="uid://b6ytt7mjsi3nu" path="res://addons/texture3d_visualizer/examples/resources/panel_base.tres" id="2_rjykk"]
+[ext_resource type="Script" uid="uid://3urq3ryrbv7n" path="res://demo/texture3d_visualizer/foldable_panel.gd" id="1_0i8io"]
+[ext_resource type="StyleBox" uid="uid://b6ytt7mjsi3nu" path="res://demo/texture3d_visualizer/resources/panel_base.tres" id="2_rjykk"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jegdn"]
 content_margin_left = 8.0

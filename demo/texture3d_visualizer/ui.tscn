@@ -1,13 +1,13 @@
 [gd_scene format=3 uid="uid://bkpb3sdg2lb86"]
 
-[ext_resource type="Script" uid="uid://biy1rusetnwem" path="res://addons/texture3d_visualizer/examples/ui.gd" id="1_4bsgp"]
-[ext_resource type="Texture2D" uid="uid://1lncdkj0i16o" path="res://addons/texture3d_visualizer/examples/icons/pause.svg" id="2_p8c81"]
-[ext_resource type="PackedScene" uid="uid://bisax1fxqarej" path="res://addons/texture3d_visualizer/examples/help_button.tscn" id="4_aggng"]
-[ext_resource type="PackedScene" uid="uid://uqhntds256kw" path="res://addons/texture3d_visualizer/examples/foldable_panel.tscn" id="5_fw67a"]
-[ext_resource type="Script" uid="uid://cbmumda7tgabn" path="res://addons/texture3d_visualizer/examples/fps_counter.gd" id="5_osayb"]
-[ext_resource type="PackedScene" uid="uid://f48td12e7gj6" path="res://addons/texture3d_visualizer/examples/scene_settings.tscn" id="6_ill7x"]
-[ext_resource type="PackedScene" uid="uid://dniq7dc630eps" path="res://addons/texture3d_visualizer/examples/noise_texture_3d_settings.tscn" id="7_ilxce"]
-[ext_resource type="PackedScene" uid="uid://gl6ksilnsb4c" path="res://addons/texture3d_visualizer/examples/fast_noise_lite_settings.tscn" id="8_jwo2q"]
+[ext_resource type="Script" uid="uid://biy1rusetnwem" path="res://demo/texture3d_visualizer/ui.gd" id="1_4bsgp"]
+[ext_resource type="Texture2D" uid="uid://1lncdkj0i16o" path="res://demo/texture3d_visualizer/icons/pause.svg" id="2_p8c81"]
+[ext_resource type="PackedScene" uid="uid://bisax1fxqarej" path="res://demo/texture3d_visualizer/help_button.tscn" id="4_aggng"]
+[ext_resource type="PackedScene" uid="uid://uqhntds256kw" path="res://demo/texture3d_visualizer/foldable_panel.tscn" id="5_fw67a"]
+[ext_resource type="Script" uid="uid://cbmumda7tgabn" path="res://demo/texture3d_visualizer/fps_counter.gd" id="5_osayb"]
+[ext_resource type="PackedScene" uid="uid://f48td12e7gj6" path="res://demo/texture3d_visualizer/scene_settings.tscn" id="6_ill7x"]
+[ext_resource type="PackedScene" uid="uid://dniq7dc630eps" path="res://demo/texture3d_visualizer/noise_texture_3d_settings.tscn" id="7_ilxce"]
+[ext_resource type="PackedScene" uid="uid://gl6ksilnsb4c" path="res://demo/texture3d_visualizer/fast_noise_lite_settings.tscn" id="8_jwo2q"]
 
 [sub_resource type="ButtonGroup" id="ButtonGroup_ih04w"]
 

@@ -2,9 +2,9 @@
 # SPDX-License-Identifier: MIT
 
 @tool
-## Parse engine class reference XMLs in [code]res://addons/texture3d_visualizer/examples/docs[/code]
+## Parse engine class reference XMLs in [code]res://demo/texture3d_visualizer/docs[/code]
 
-const DOCS_PATH := "res://addons/texture3d_visualizer/examples/docs/%s.xml"
+const DOCS_PATH := "res://demo/texture3d_visualizer/docs/%s.xml"
 
 static var descriptions_by_class: Dictionary[String, Dictionary] = {}
 static var reference_regex := RegEx.create_from_string(

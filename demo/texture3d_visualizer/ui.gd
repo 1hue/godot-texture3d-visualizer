@@ -16,12 +16,12 @@ signal wireframe_toggled(toggled_on: bool)
 signal rotation_paused(paused: bool)
 signal msaa_selected(msaa: Viewport.MSAA)
 
-const PlayIcon: Texture2D = preload("res://addons/texture3d_visualizer/examples/icons/play.svg")
-const PauseIcon: Texture2D = preload("res://addons/texture3d_visualizer/examples/icons/pause.svg")
-const NoiseTexture3DSettings = preload("res://addons/texture3d_visualizer/examples/noise_texture_3d_settings.gd")
-const SettingsPanel = preload("res://addons/texture3d_visualizer/examples/settings_panel.gd")
-const SceneSettings = preload("res://addons/texture3d_visualizer/examples/scene_settings.gd")
-const FPSCounter = preload("res://addons/texture3d_visualizer/examples/fps_counter.gd")
+const PlayIcon: Texture2D = preload("res://demo/texture3d_visualizer/icons/play.svg")
+const PauseIcon: Texture2D = preload("res://demo/texture3d_visualizer/icons/pause.svg")
+const NoiseTexture3DSettings = preload("res://demo/texture3d_visualizer/noise_texture_3d_settings.gd")
+const SettingsPanel = preload("res://demo/texture3d_visualizer/settings_panel.gd")
+const SceneSettings = preload("res://demo/texture3d_visualizer/scene_settings.gd")
+const FPSCounter = preload("res://demo/texture3d_visualizer/fps_counter.gd")
 
 @export var preset_group: ButtonGroup
 
